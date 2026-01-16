@@ -1,0 +1,4 @@
+while wait() do
+game:GetService("Players").LocalPlayer.Character.SuperSpeedCoil.Speed:FireServer('99999',false)
+wait(0.1)
+end
